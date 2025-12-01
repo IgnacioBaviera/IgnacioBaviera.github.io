@@ -110,9 +110,9 @@ Busco integrarme a un equipo donde pueda aportar valor real desde el día uno, y
 
 # 📫 Contacto
 
-* **Email:** *(tu email aquí)*
-* **GitHub:** *(tu URL aquí)*
-* **LinkedIn:** *(tu URL aquí — recomendada)*
+* **Email:** * BavieraIgnacio52@gmail.com *
+* **GitHub:** * https://github.com/IgnacioBaviera *
+* **LinkedIn:** * https://github.com/IgnacioBaviera *
 
 ---
 
